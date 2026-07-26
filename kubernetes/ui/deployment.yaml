@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: weatherapp-ui
-          image: "afakharany/weatherapp-ui:lab"
+          image: "sarahassan11/weatherapp-ui:lab"
           imagePullPolicy: IfNotPresent
           env:
           - name: AUTH_HOST
