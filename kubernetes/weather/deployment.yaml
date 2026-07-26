@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: weatherapp-weather
-          image: "afakharany/weatherapp-weather:lab"
+          image: "sarahassan11/weatherapp-weather:lab"
           imagePullPolicy: IfNotPresent
           env:
           - name: APIKEY
