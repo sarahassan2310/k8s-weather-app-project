@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: weatherapp-auth
-        image: afakharany/weatherapp-auth:lab
+        image: sarahassan11/weatherapp-auth:lab
         imagePullPolicy: IfNotPresent
         ports:
           - containerPort: 8080
